@@ -1,3 +1,1 @@
-This architecture is especially useful for Proof of Concept (PoC) environments, as it allows for the automated disposal of resources after a certain period (e.g., 15 days), preventing unnecessary consumption and keeping costs under control. In most cases, the cost associated with this solution is virtually zero or limited to a few cents during the execution of a PoC.
-
-Furthermore, it represents an interesting use case because it integrates resource governance, automation, and tagging capabilities with services such as AWS Lambda, Amazon EventBridge, and Amazon SNS. These components are widely used in enterprise environments to implement operational controls, optimize costs, and strengthen cloud governance practices.
+Repositorio de laboratorios prácticos enfocados en servicios de Amazon Web Services (AWS), diseñados para fortalecer conocimientos en arquitectura cloud, seguridad, automatización, monitoreo y operación de entornos empresariales.
